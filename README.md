@@ -7,6 +7,8 @@ The open source work below is mostly small Go CLIs: one binary each, local by de
 
 - [**secretrail**](https://github.com/RehmanaliMomin/secretrail): finds the API keys, tokens and private keys you have already sent to coding agents, by scanning Claude Code, Codex, Cursor, Gemini CLI and OpenClaw transcripts on your machine. Masked output only. `brew install RehmanaliMomin/tap/secretrail`
 
+- [**lurewatch**](https://github.com/RehmanaliMomin/lurewatch): finds "paste this command" and password-zip malware lures in agent skills, plugins and GitHub issue comments, as a CLI and a GitHub Action. Never runs anything. `brew install RehmanaliMomin/tap/lurewatch`
+
 #### Developer workflow
 
 - [**dafuq**](https://github.com/RehmanaliMomin/dafuq): fixes your previous console command. A single-binary Go rebuild of thefuck with all 169 rules passing its test suite, a local-first AI fallback and a mode agents can call. `brew install RehmanaliMomin/tap/dafuq`
