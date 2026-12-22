@@ -6,7 +6,6 @@ The open source work below is mostly small Go CLIs: one binary each, local by de
 #### AI agent security
 
 - [**secretrail**](https://github.com/RehmanaliMomin/secretrail): finds the API keys, tokens and private keys you have already sent to coding agents, by scanning Claude Code, Codex, Cursor, Gemini CLI and OpenClaw transcripts on your machine. Masked output only. `brew install RehmanaliMomin/tap/secretrail`
-
 - [**lurewatch**](https://github.com/RehmanaliMomin/lurewatch): finds "paste this command" and password-zip malware lures in agent skills, plugins and GitHub issue comments, as a CLI and a GitHub Action. Never runs anything. `brew install RehmanaliMomin/tap/lurewatch`
 
 #### Developer workflow
